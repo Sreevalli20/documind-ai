@@ -56,8 +56,8 @@ def main() -> None:
         r["lang"] = row["metadata"]["language"]
         r["doc_type"] = row["metadata"]["doc_type"]
         results.append(r)
-        if (i + 1) % 10 == 0:
-            print(f"  {i+1}/{len(rows)}  elapsed={time.time()-t0:.0f}s")
+        if (i + 1) % 5 == 0:
+            print(f"  {i+1}/{len(rows)}  elapsed={time.time()-t0:.0f}s", flush=True)
 
     summary = aggregate(results)
     summary["model"] = args.model
