@@ -54,4 +54,6 @@ inference path (chat template + JSON repair parsing).
 ## Links
 
 - GitHub: https://github.com/Sreevalli20/documind-ai
-- Dataset (Kaggle): _added on release_
+- Hugging Face: https://huggingface.co/kjkhkj/documind-ai-extractor
+- Kaggle dataset: prepared in `kaggle_dataset/` (upload pending Kaggle API credentials)
+- Benchmarks: `benchmarks/` in the GitHub repo — field F1 0.717 → 0.900 vs baseline (n=20 held-out)
