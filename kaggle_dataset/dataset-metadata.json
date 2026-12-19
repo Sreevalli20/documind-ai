@@ -1,0 +1,6 @@
+{
+  "title": "DocuMind AI Synthetic Multilingual Business Documents",
+  "id": "Sreevalli20/documind-ai-documents",
+  "licenses": [{"name": "CC-BY-4.0"}],
+  "description": "Original synthetic dataset of 4,000 multilingual business documents (invoices, receipts, purchase orders) in 7 languages with missing fields, OCR noise, ambiguous dates, multiple currencies and arithmetic inconsistencies. Prompt/completion SFT pairs + ground-truth metadata for the DocuMind AI document extraction model (Adaptive Intelligence Challenge 2026)."
+}

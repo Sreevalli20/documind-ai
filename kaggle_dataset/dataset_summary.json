@@ -1,0 +1,22 @@
+{
+  "total": 4000,
+  "train": 3000,
+  "val": 500,
+  "test": 500,
+  "languages": {
+    "fr": 585,
+    "hi": 557,
+    "es": 592,
+    "ar": 555,
+    "en": 607,
+    "de": 542,
+    "pt": 562
+  },
+  "doc_types": {
+    "purchase_order": 1309,
+    "invoice": 1389,
+    "receipt": 1302
+  },
+  "inconsistent": 697,
+  "seed": 20261219
+}
